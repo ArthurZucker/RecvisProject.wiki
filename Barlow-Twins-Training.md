@@ -4,7 +4,7 @@
 
 Our implementation relies on the `trainer.py` file which is responsible for the initialization of the `PyTorch lightning datamodule` and the `PyTorch lighting module`. 
 
-In order to use a particular backbone, it has to be defined in the `model` folder. You have to configure the corresponding hyperparmeter in the [config file](config/hparams.py) : 
+In order to use a particular backbone, it has to be defined in the `model` folder. You have to configure the corresponding hyperparmeter in the [config file](https://github.com/ArthurZucker/RecvisProject/config/hparams.py) : 
 ```python
 class BarlowConfig:
 ...
